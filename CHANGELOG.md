@@ -32,6 +32,9 @@ All notable changes to jellyfish are documented here. The format follows
   and `gh attestation verify --bundle` reads either name; the SLSA
   `.intoto.jsonl` name lets OpenSSF Scorecard count it as provenance, not
   only a signature.
+- Dependabot now proposes updates for indirect Go modules as well as direct
+  ones, so a vulnerable transitive module such as `golang.org/x/net` is
+  picked up by the weekly grouped update rather than by hand.
 
 ### Security
 
