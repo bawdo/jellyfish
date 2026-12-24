@@ -33,6 +33,15 @@ All notable changes to jellyfish are documented here. The format follows
   `.intoto.jsonl` name lets OpenSSF Scorecard count it as provenance, not
   only a signature.
 
+### Security
+
+- `golang.org/x/net` is updated to v0.64.0 to pick up the fixes for
+  GO-2026-7051 and GO-2026-7052, which govulncheck reached through the Iru
+  client's HTTP transport. It is an indirect dependency of the Gmail
+  client, and the update also takes `golang.org/x/crypto` to v0.60.0.
+  The grouped Go module updates from Dependabot (`go-pretty` v6.9.6,
+  `x/term` v0.49.0, `google.golang.org/api` v0.318.0) are included.
+
 ## [0.4.0] - 2026-10-30
 
 ### Added
